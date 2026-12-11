@@ -15,8 +15,8 @@ set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} ${_sse_flags}")
 set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -w -nostdinc")
 set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -D__DARWIN_UNIX03 -fPIC")
 
-# x86Sim: SQLITE_ENABLE_DESERIALIZE for sqlite3_serialize/sqlite3_deserialize (exported by macOS's libsqlite3; used by
-# the simulator runtime's update_dyld_sim_shared_cache)
+# SQLITE_ENABLE_DESERIALIZE for sqlite3_serialize/sqlite3_deserialize (exported by macOS's libsqlite3;
+# used by the iOS simulator runtime's update_dyld_sim_shared_cache)
 add_definitions(-DHAVE_CONFIG_H -DSQLITE_ENABLE_FTS5 -DSQLITE_ENABLE_DESERIALIZE)
 
 include_directories(${CMAKE_CURRENT_SOURCE_DIR}/)
